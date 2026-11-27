@@ -59,12 +59,13 @@ Estudiante de **Ingeniería de Sistemas** en la Universidad de San Buenaventura 
       <img src="https://img.shields.io/badge/SQLite-111111?style=flat-square&logo=sqlite&logoColor=B5F25B"/>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Johan-Santacruz/Portafolio">Portafolio</a></h3>
-      Código de <a href="https://johanbalanta.site">johanbalanta.site</a>: retrato interactivo a pantalla completa, sección editorial y trabajos con capturas reales.
+      <h3><a href="https://github.com/Karlyvelasquez/Nimbus">Nimbus</a></h3>
+      Predicción de lluvias con deep learning (GRU y Transformers) sobre datos de estaciones, con agentes de IA, dashboard web y bot de Telegram.
       <br/><br/>
-      <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=B5F25B"/>
+      <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=B5F25B"/>
+      <img src="https://img.shields.io/badge/Keras-111111?style=flat-square&logo=keras&logoColor=B5F25B"/>
       <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=B5F25B"/>
-      <img src="https://img.shields.io/badge/Vite-111111?style=flat-square&logo=vite&logoColor=B5F25B"/>
+      <img src="https://img.shields.io/badge/Telegram-111111?style=flat-square&logo=telegram&logoColor=B5F25B"/>
     </td>
   </tr>
 </table>
