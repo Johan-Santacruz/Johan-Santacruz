@@ -13,25 +13,47 @@
 <p align="center">
   <a href="https://johanbalanta.site"><img src="https://img.shields.io/badge/johanbalanta.site-111111?style=for-the-badge&logo=googlechrome&logoColor=B5F25B" alt="Portafolio"/></a>
   <img src="https://img.shields.io/badge/Cali,%20Colombia-111111?style=for-the-badge&logo=googlemaps&logoColor=B5F25B" alt="Cali, Colombia"/>
-  <a href="https://orcid.org/0009-0005-3570-0167"><img src="https://img.shields.io/badge/ORCID-111111?style=for-the-badge&logo=orcid&logoColor=B5F25B" alt="ORCID"/></a>
+  <a href="https://www.linkedin.com/in/johan-santacruz-366a641aa/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=B5F25B" alt="LinkedIn"/></a>
 </p>
 
 ## // Sobre mí
 
-Estudiante de **Ingeniería de Sistemas** en la Universidad de San Buenaventura Cali y **Automation & Integration Developer**. Trabajo en automatización RPA, integración de APIs e IA aplicada, y desarrollo proyectos de **IA y PLN con enfoque social** para Colombia. Miembro del semillero **PADIA** (programación, analítica de datos e IA).
+Estudiante de **Ingeniería de Sistemas** (8.º semestre) en la Universidad de San Buenaventura Cali, antes técnico en Electricidad Industrial. Me encanta el desarrollo web, automatizar procesos y conectar APIs e inteligencia artificial para resolver problemas reales. Miembro del semillero de investigación **PADIA** (programación, IA y analítica de datos).
+
+`Español nativo` · `Inglés B1`
+
+## // Experiencia
+
+```
+▸ 2026 — hoy   Familia Insurances · RPA, APIs & AI Developer (Massachusetts, USA · híbrido)
+               Automatizo procesos internos, conecto APIs y modelos de IA a los flujos
+               de la empresa y valido lo que sale a producción.
+▸ 2025 — hoy   Semillero PADIA · USB Cali — proyectos de IA aplicados a problemas reales
+```
 
 ## // Logros
 
 ```
-▸ Hackathon Colombia 5.0 (MinTIC) — ganador regional y 2.º lugar nacional
-▸ SALA, Summit of AI in Latam (Quito, Ecuador) — participante
-▸ Ganador de hackatones nacionales e internacionales
+▸ Hackathon Colombia 5.0 (MinTIC) — 1.er lugar regional y finalista en Bogotá
+▸ SALA AI Summit (Quito) — 4.º lugar: predicción del clima en Galápagos con redes neuronales líquidas
+▸ IEEE Xplore (AMITIC 2025) — publicación: planificación de rutas para robótica móvil
 ```
 
 ## // Tecnologías
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,html,css,nodejs,express,react,vite,django,fastapi,sqlite,mysql,git,github&perline=8&theme=light" alt="tecnologías"/>
+  <img src="https://skillicons.dev/icons?i=py,java,js,ts,c,cpp,go,php,html,css,react,nextjs,vite,nodejs,express,fastapi,flask,django&perline=9&theme=light" alt="lenguajes y web"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,postgres,mysql,mongodb,sqlite,firebase,supabase,redis,docker,kubernetes,linux,githubactions,aws,gcp,azure,cloudflare&perline=9&theme=light" alt="IA, datos y cloud"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/n8n-111111?style=flat-square&logo=n8n&logoColor=B5F25B"/>
+  <img src="https://img.shields.io/badge/Rocketbot%20RPA-111111?style=flat-square&logo=robotframework&logoColor=B5F25B"/>
+  <img src="https://img.shields.io/badge/Keras-111111?style=flat-square&logo=keras&logoColor=B5F25B"/>
+  <img src="https://img.shields.io/badge/Pandas-111111?style=flat-square&logo=pandas&logoColor=B5F25B"/>
+  <img src="https://img.shields.io/badge/Jupyter-111111?style=flat-square&logo=jupyter&logoColor=B5F25B"/>
+  <img src="https://img.shields.io/badge/IA%20generativa-111111?style=flat-square&logo=anthropic&logoColor=B5F25B"/>
 </p>
 
 <p align="center">
@@ -73,6 +95,11 @@ Estudiante de **Ingeniería de Sistemas** en la Universidad de San Buenaventura 
 ## // Contacto
 
 <p align="center">
-  <a href="https://johanbalanta.site"><img src="https://img.shields.io/badge/Visita%20mi%20portafolio-B5F25B?style=for-the-badge&logo=googlechrome&logoColor=111111&labelColor=B5F25B" alt="Portafolio"/></a>
+  <a href="https://www.linkedin.com/in/johan-santacruz-366a641aa/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=B5F25B" alt="LinkedIn"/></a>
+  <a href="mailto:camilobalanta1@gmail.com"><img src="https://img.shields.io/badge/camilobalanta1@gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=B5F25B" alt="Email"/></a>
   <a href="https://orcid.org/0009-0005-3570-0167"><img src="https://img.shields.io/badge/ORCID-111111?style=for-the-badge&logo=orcid&logoColor=B5F25B" alt="ORCID"/></a>
+</p>
+
+<p align="center">
+  <a href="https://johanbalanta.site"><img src="https://img.shields.io/badge/Visita%20mi%20portafolio%20%E2%86%92-B5F25B?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portafolio"/></a>
 </p>
