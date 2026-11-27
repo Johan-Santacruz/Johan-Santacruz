@@ -42,7 +42,7 @@ Estudiante de **Ingeniería de Sistemas** en la Universidad de San Buenaventura 
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3><a href="https://github.com/Johan-Santacruz/BogotaHackColombia5.0">BogotaHackColombia5.0</a></h3>
       Auditoría con IA de contratos públicos (SECOP II): score de riesgo de 0 a 100, informes PDF, mapa de riesgo y bot de Telegram por texto o voz.
       <br/><br/>
@@ -50,7 +50,7 @@ Estudiante de **Ingeniería de Sistemas** en la Universidad de San Buenaventura 
       <img src="https://img.shields.io/badge/GPT--4o-111111?style=flat-square&logo=openai&logoColor=B5F25B"/>
       <img src="https://img.shields.io/badge/Telegram-111111?style=flat-square&logo=telegram&logoColor=B5F25B"/>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3><a href="https://github.com/Johan-Santacruz/AgenX-Hackathon">AgenX-Hackathon</a></h3>
       Plataforma con IA para recibir, clasificar y priorizar incidentes automáticamente.
       <br/><br/>
@@ -58,22 +58,13 @@ Estudiante de **Ingeniería de Sistemas** en la Universidad de San Buenaventura 
       <img src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=B5F25B"/>
       <img src="https://img.shields.io/badge/SQLite-111111?style=flat-square&logo=sqlite&logoColor=B5F25B"/>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3><a href="https://github.com/Johan-Santacruz/Portafolio">Portafolio</a></h3>
       Código de <a href="https://johanbalanta.site">johanbalanta.site</a>: retrato interactivo a pantalla completa, sección editorial y trabajos con capturas reales.
       <br/><br/>
       <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=B5F25B"/>
       <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=B5F25B"/>
       <img src="https://img.shields.io/badge/Vite-111111?style=flat-square&logo=vite&logoColor=B5F25B"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Johan-Santacruz/ProtoSmartPark">ProtoSmartPark</a></h3>
-      Prototipo de parqueadero inteligente construido aplicando patrones de diseño de software.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=B5F25B"/>
-      <img src="https://img.shields.io/badge/Patrones%20de%20diseño-111111?style=flat-square"/>
     </td>
   </tr>
 </table>
