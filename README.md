@@ -41,20 +41,40 @@ Estudiante de **Ingeniería de Sistemas** (8.º semestre) en la Universidad de S
 
 ## // Tecnologías
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,js,ts,c,cpp,go,php,html,css,react,nextjs,vite,nodejs,express,fastapi,flask,django&perline=9&theme=light" alt="lenguajes y web"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,postgres,mysql,mongodb,sqlite,firebase,supabase,redis,docker,kubernetes,linux,githubactions,aws,gcp,azure,cloudflare&perline=9&theme=light" alt="IA, datos y cloud"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/n8n-111111?style=flat-square&logo=n8n&logoColor=B5F25B"/>
-  <img src="https://img.shields.io/badge/Rocketbot%20RPA-111111?style=flat-square&logo=robotframework&logoColor=B5F25B"/>
-  <img src="https://img.shields.io/badge/Keras-111111?style=flat-square&logo=keras&logoColor=B5F25B"/>
-  <img src="https://img.shields.io/badge/Pandas-111111?style=flat-square&logo=pandas&logoColor=B5F25B"/>
-  <img src="https://img.shields.io/badge/Jupyter-111111?style=flat-square&logo=jupyter&logoColor=B5F25B"/>
-  <img src="https://img.shields.io/badge/IA%20generativa-111111?style=flat-square&logo=anthropic&logoColor=B5F25B"/>
-</p>
+<table>
+  <tr>
+    <td width="22%"><code>// Lenguajes</code></td>
+    <td><img src="https://skillicons.dev/icons?i=py,java,js,ts,c,cpp,go,php&theme=light" height="40"/></td>
+  </tr>
+  <tr>
+    <td width="22%"><code>// Desarrollo web</code></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite,nodejs,express,fastapi,flask,django&theme=light" height="40"/></td>
+  </tr>
+  <tr>
+    <td width="22%"><code>// IA y datos</code></td>
+    <td><img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=light" height="40"/><br/><img src="https://img.shields.io/badge/Keras-111111?style=flat-square&logo=keras&logoColor=B5F25B"/> <img src="https://img.shields.io/badge/NumPy-111111?style=flat-square&logo=numpy&logoColor=B5F25B"/> <img src="https://img.shields.io/badge/Pandas-111111?style=flat-square&logo=pandas&logoColor=B5F25B"/> <img src="https://img.shields.io/badge/Matplotlib-111111?style=flat-square&logo=plotly&logoColor=B5F25B"/> <img src="https://img.shields.io/badge/Jupyter-111111?style=flat-square&logo=jupyter&logoColor=B5F25B"/></td>
+  </tr>
+  <tr>
+    <td width="22%"><code>// IA generativa</code></td>
+    <td><img src="https://img.shields.io/badge/Claude-111111?style=flat-square&logo=anthropic&logoColor=B5F25B"/> <img src="https://img.shields.io/badge/ChatGPT-111111?style=flat-square&logo=openai&logoColor=B5F25B"/> <img src="https://img.shields.io/badge/Gemini-111111?style=flat-square&logo=googlegemini&logoColor=B5F25B"/> <img src="https://img.shields.io/badge/Llama-111111?style=flat-square&logo=meta&logoColor=B5F25B"/> <img src="https://img.shields.io/badge/Perplexity-111111?style=flat-square&logo=perplexity&logoColor=B5F25B"/> <img src="https://img.shields.io/badge/GitHub%20Copilot-111111?style=flat-square&logo=githubcopilot&logoColor=B5F25B"/></td>
+  </tr>
+  <tr>
+    <td width="22%"><code>// Bases de datos</code></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase,supabase,redis&theme=light" height="40"/></td>
+  </tr>
+  <tr>
+    <td width="22%"><code>// DevOps y cloud</code></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,githubactions,aws,gcp,azure,cloudflare&theme=light" height="40"/></td>
+  </tr>
+  <tr>
+    <td width="22%"><code>// Automatización</code></td>
+    <td><img src="https://img.shields.io/badge/n8n-111111?style=flat-square&logo=n8n&logoColor=B5F25B"/> <img src="https://img.shields.io/badge/Rocketbot%20RPA-111111?style=flat-square&logo=robotframework&logoColor=B5F25B"/></td>
+  </tr>
+  <tr>
+    <td width="22%"><code>// Control de versiones</code></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github&theme=light" height="40"/></td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Johan-Santacruz&layout=compact&bg_color=111111&title_color=B5F25B&text_color=FFFFFF&hide_border=true&border_radius=6&locale=es" alt="lenguajes más usados" width="45%"/>
